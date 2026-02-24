@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome to Jenkins</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f1624;
+            color: white;
+        }
+
+        /* Navbar */
+        .navbar {
+            background-color: black;
+            padding: 15px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .navbar h2 {
+            margin: 0;
+            color: white;
+        }
+
+        .navbar ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+
+        .navbar ul li {
+            display: inline;
+        }
+
+        .navbar ul li a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        /* Hero Section */
+        .hero {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 80px 100px;
+        }
+
+        .hero img {
+            width: 350px;
+        }
+
+        .hero-text h1 {
+            font-size: 60px;
+            margin-bottom: 10px;
+        }
+
+        .hero-text p {
+            font-size: 18px;
+            line-height: 1.6;
+            max-width: 500px;
+        }
+
+        .buttons {
+            margin-top: 20px;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            margin-right: 10px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-download {
+            background-color: #1f6feb;
+            color: white;
+        }
+
+        .btn-doc {
+            background-color: #2e2e2e;
+            color: white;
+        }
+
+        /* Awards Section */
+        .awards {
+            background: linear-gradient(to right, #ff7e00, #ff003c);
+            padding: 60px 100px;
+        }
+
+        .awards h2 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .awards p {
+            font-size: 18px;
+            max-width: 700px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <div class="navbar">
+        <h2>Jenkins</h2>
+        <ul>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Documentation</a></li>
+            <li><a href="#">Plugins</a></li>
+            <li><a href="#">Community</a></li>
+            <li><a href="#">Download</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <img src="https://www.jenkins.io/images/logos/jenkins/jenkins.png" alt="Jenkins Logo">
+
+        <div class="hero-text">
+            <h1>Jenkins</h1>
+            <p>
+                Build great things at any scale. The leading open source
+                automation server provides hundreds of plugins to support
+                building, deploying and automating any project.
+            </p>
+
+            <div class="buttons">
+                <button class="btn btn-download">Download</button>
+                <button class="btn btn-doc">Documentation</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Awards Section -->
+    <div class="awards">
+        <h2>Jenkins 2025 Community Awards</h2>
+        <p>
+            The Jenkins 2025 Community Awards winners have been announced!
+            Congratulations to all the winners and thank you for all of your contributions.
+        </p>
+    </div>
+
+</body>
+</html>
